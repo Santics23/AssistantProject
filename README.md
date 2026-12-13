@@ -76,3 +76,6 @@ Roles válidos: `controllers`, `services`, `repositories`, `repositoryInterfaces
 ## Despliegue
 
 Vercel con el preajuste de Vite (`npm run build`, salida `dist`). No requiere variables de entorno.
+
+
+
